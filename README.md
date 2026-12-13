@@ -1,7 +1,7 @@
-## Hi I'm Yushen!😊👋
-**Data Analytics | Python | SQL | Tableau**
+## Hi I'm Yushen!👋
+**Data Analytics | Python | SQL | Tableau | Power BI**
 
-A data analytics student with a background in video production, psychology, and hands-on operational work. I'm especially interested in understanding how people and systems work, then using data and technology to make those systems clearer and more useful.
+An early-career data analytics professional with a multidisciplinary background in video production, psychology, and hands-on operations. I'm especially interested in understanding how people and systems work, then using data and technology to make those systems more efficient, understandable, and useful.
 
 ## Featured Projects
 
@@ -29,6 +29,16 @@ collaborative approach made her a valuable contributor to the project."
 
 [View full client feedback](https://wgu.riipen.com/feedbacks/pL42bDGO)
 
+### 📦 Procurement Lead Time Analysis
+**Python • Statistical Analysis • Quantile Regression • Data Visualization**
+
+Analyzed 1.6 million procurement events from a multinational manufacturer to investigate lead time variability across 17 spend-area groups.
+
+Applied linear and quantile regression to examine procurement lead times at the mean, median, and 90th percentile, assessed the impact of missing data through sensitivity analysis, and identified three spend areas for further operational review.
+
+![Visuals](files/procurement-visuals.gif)
+
+[View Github Repository & Analysis Decisions](https://github.com/yushenc/Procurement-Lead-Time-Analysis)
 
 ### 📊 YouTube Trending Videos: A Category Analysis 
 **Tableau • Data Cleaning • Data Visualization**
@@ -45,32 +55,5 @@ drilldowns and engagement analysis.
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/shared/M8G9HM284?:display_count=n&:origin=viz_share_link)
 
 [View Github Repository & Analysis Decisions](https://github.com/yushenc/youtube-trending-videos-a-category-analysis/blob/main/README.md)
-
-### 💼 Occupational Growth & Skills Analysis 
-
-**Data Integration • Wrangling • Python • Pandas • NumPy • REST API**
-
-Combined and cleaned BLS employment projections and O*NET skills data 
-to examine which skills are most important across the ten fastest-growing U.S. 
-occupations projected for 2024–2034. 
-
-The project involved API data collection, data-quality assessment, occupation-code 
-alignment, dataset integration, and visualization.
-
-[View Analysis](https://github.com/yushenc/occupational-growth-and-skills-analysis-python)
-
-### 🚲 Bikeshare Demand Analysis
-
-**R • Data Wrangling • Exploratory Analysis**
-
-Analyzed bike-sharing trip data to investigate usage patterns
-and relationships between rider behavior and trip characteristics.
-
-Performed data cleaning, transformation, and exploratory analysis,
-and visualization in R.
-
-![Charts](files/bikeshare_demand_charts.gif)
-
-[View Analysis](https://github.com/yushenc/bikeshare-demand-analysis-r/tree/main)
 
 ## Let's Connect! [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yushenchiu/) [![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail&logoColor=white)](mailto:yushenc10@gmail.com)

@@ -40,6 +40,17 @@ Applied linear and quantile regression to examine procurement lead times at the 
 
 [View Github Repository & Analysis Decisions](https://github.com/yushenc/Procurement-Lead-Time-Analysis)
 
+### 📈 Occupational Growth and Skills Analysis
+**Python • Pandas • REST APIs • Data Wrangling • Data Visualization**
+
+Integrated U.S. Bureau of Labor Statistics employment projections with O*NET skills data to examine the importance of 35 skills across the ten fastest-growing U.S. occupations projected for 2024–2034.
+
+Standardized occupational codes, resolved data quality issues, and aligned records across both sources. Identified critical thinking, active listening, and reading comprehension as the three highest-rated skills across these occupations.
+
+![Visuals](files/occupational-growth-and-skills-analysis-visuals.gif)
+
+[View Github Repository & Analysis Decisions](https://github.com/yushenc/occupational-growth-and-skills-analysis-python)
+
 ### 📊 YouTube Trending Videos: A Category Analysis 
 **Tableau • Data Cleaning • Data Visualization**
 
